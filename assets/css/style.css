@@ -652,3 +652,26 @@ footer {
     color: #787774;
     flex-shrink: 0;
 }
+
+/* Home Page Icons */
+
+.page-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.page-link svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 1.7;
+    color: #787774;
+    flex-shrink: 0;
+}
+
+.page-link span {
+    text-decoration: underline;
+    text-decoration-color: #d3d3d1;
+    text-underline-offset: 4px;
+}
