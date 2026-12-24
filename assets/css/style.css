@@ -636,3 +636,19 @@ footer {
         padding: 15px;
     }
 }
+
+/* Navigation Icons */
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.nav-item svg {
+    width: 16px;
+    height: 16px;
+    stroke-width: 1.7;
+    color: #787774;
+    flex-shrink: 0;
+}
