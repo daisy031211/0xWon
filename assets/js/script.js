@@ -92,10 +92,24 @@ async function loadData() {
 // Notion Components
 // =========================
 
+const pageIcons = {
+    home: "house",
+    goals: "target",
+    winter: "list-todo",
+    calendar: "calendar-days",
+    development: "code-xml",
+    ctf: "terminal",
+    bugbounty: "bug",
+    docs: "file-text",
+    papers: "book-open",
+    activities: "award"
+};
+
 function pageLinks(items) {
     return Object.entries(items).map(([id, name]) => `
         <a class="page-link" href="#${id}">
-            ▱ ${escapeHTML(name)}
+            <i data-lucide="${pageIcons[id] || "file-text"}"></i>
+            <span>${escapeHTML(name)}</span>
         </a>
     `).join("");
 }
@@ -737,6 +751,9 @@ async function render() {
 
         case "home":
             content.innerHTML = homePage();
+            if (window.lucide) {
+                lucide.createIcons();
+            }
             break;
 
         case "goals":
