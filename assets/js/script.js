@@ -246,7 +246,7 @@ function homePage() {
             <div class="profile-info">
 
                 <span class="label">Name</span>
-                <span>Hyowon</span>
+                <span>최효원</span>
 
                 <span class="label">University</span>
                 <span>상명대학교</span>
@@ -256,7 +256,7 @@ function homePage() {
 
                 <span class="label">Interests</span>
                 <span>
-                    System Hacking · Reversing · IoT
+                    System Hacking · Reversing
                 </span>
 
                 <span class="label">GitHub</span>
@@ -282,16 +282,6 @@ function homePage() {
                 <section>
                     <h2>Planning</h2>
                     ${pageLinks(planning)}
-
-                    <div class="callout">
-                        <strong>Current Focus</strong>
-
-                        <p>
-                            System Hacking<br>
-                            Binary Analysis<br>
-                            Vulnerability Research
-                        </p>
-                    </div>
                 </section>
 
             </div>
